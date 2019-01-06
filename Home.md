@@ -17,7 +17,8 @@ Download to Android from [here](https://build.phonegap.com/apps/3425568/share). 
 # Still to do
 Lots!
 * Save the current event so data is not lost when the app is closed
-* Handle non-standard start times and time penalties (to handle late starts and reserves)
+* Change the number of riders (currently fixed at 120)
+* Handle non-standard start times and time penalties (e.g. handle late starts and reserves)
 * Get a very accurate time from a built-in GPS device
 * Transmit results to HQ (via a website)
 * Improve the interface (very rough at the moment)
