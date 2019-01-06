@@ -1,6 +1,6 @@
 # Welcome to the TTTimer wiki!
 
-This is a simple app for use in time trials.  It's very much a prototype at the moment so it's not recommended to use it without some form of backup (i.e. traditional timekeeping procedures).
+This is a simple app for use in time trials.  It's very much a prototype at the moment so it's not recommended to use it without some form of backup (i.e. traditional timekeeping procedures).  You can preview it on the web [here](http://stevelockwood.net/tttimer/) or you can download it to an Android device.
 
 # Installation
 Download to Android from [here](https://build.phonegap.com/apps/3425568/share).  You will need to temporarily allow apps from unknown sources.  (Ultimately the app should be available from Google Play Store.)
@@ -21,3 +21,4 @@ Lots!
 * Get a very accurate time from a built-in GPS device
 * Transmit results to HQ (via a website)
 * Improve the interface (very rough at the moment)
+* Display the battery status
