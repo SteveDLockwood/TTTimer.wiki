@@ -7,16 +7,20 @@ Download to Android from [here](https://build.phonegap.com/apps/3425568/share). 
 # Basic Operation
 ## Starting up
 * Start the app
-* Click setup. Set the start time. Click SET.
+* Click setup.
+* Click CLEAR ALL
+* Set the start time. Click SET.
 ## Timing an event
 * Click TIME when a rider crosses the line
 * The recorded time and a list of available rider numbers will be displayed. Click the number of the rider who has just finished.  Alternatively, click IGNORE if the timer was pressed and no rider needs to be recorded.
 * The rider's calculated time will be displayed
 * To correct an error, press the line which shows the time.  This will allow to you to: change the rider number, "un-ignore" a time so it can be allocated to a rider, de-allocate the rider so he/she can be allocated to a different recorded time.
 
+# Features
+* Saves the current data so it's not lost of you close and re-open the app
+
 # Still to do
 Lots!
-* Save the current event so data is not lost when the app is closed
 * Change the number of riders (currently fixed at 120)
 * Handle non-standard start times and time penalties (e.g. handle late starts and reserves)
 * Get a very accurate time from a built-in GPS device
